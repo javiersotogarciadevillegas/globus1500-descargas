@@ -9,10 +9,10 @@ Dos programas en castellano para sacar partido al electroestimulador **Globus Ge
 
 | | Windows (recomendado: instalador) | Windows (sin instalar) | Android |
 |---|---|---|---|
-| 📘 **Guía Genesy 1500** | [Instalar_Guia_Genesy1500.exe](https://github.com/javiersotogarciadevillegas/globus1500-descargas/releases/latest/download/Instalar_Guia_Genesy1500.exe) | [Guia_Genesy1500.exe](https://github.com/javiersotogarciadevillegas/globus1500-descargas/releases/latest/download/Guia_Genesy1500.exe) | [Guia_Genesy1500.apk](https://github.com/javiersotogarciadevillegas/globus1500-descargas/releases/latest/download/Guia_Genesy1500.apk) |
-| 🩺 **Mi tratamiento Globus** | [Instalar_Mi_tratamiento_Globus.exe](https://github.com/javiersotogarciadevillegas/globus1500-descargas/releases/latest/download/Instalar_Mi_tratamiento_Globus.exe) | [Mi_tratamiento_Globus.exe](https://github.com/javiersotogarciadevillegas/globus1500-descargas/releases/latest/download/Mi_tratamiento_Globus.exe) | [Mi_tratamiento_Globus.apk](https://github.com/javiersotogarciadevillegas/globus1500-descargas/releases/latest/download/Mi_tratamiento_Globus.apk) |
+| 📘 **Guía Genesy 1500** | [Instalar_Guia_Genesy1500.exe](https://github.com/javiersotogarciadevillegas/globus1500-descargas/raw/main/descargas/Instalar_Guia_Genesy1500.exe) | [Guia_Genesy1500.exe](https://github.com/javiersotogarciadevillegas/globus1500-descargas/raw/main/descargas/Guia_Genesy1500.exe) | [Guia_Genesy1500.apk](https://github.com/javiersotogarciadevillegas/globus1500-descargas/raw/main/descargas/Guia_Genesy1500.apk) |
+| 🩺 **Mi tratamiento Globus** | [Instalar_Mi_tratamiento_Globus.exe](https://github.com/javiersotogarciadevillegas/globus1500-descargas/raw/main/descargas/Instalar_Mi_tratamiento_Globus.exe) | [Mi_tratamiento_Globus.exe](https://github.com/javiersotogarciadevillegas/globus1500-descargas/raw/main/descargas/Mi_tratamiento_Globus.exe) | [Mi_tratamiento_Globus.apk](https://github.com/javiersotogarciadevillegas/globus1500-descargas/raw/main/descargas/Mi_tratamiento_Globus.apk) |
 
-Todas las versiones: [Releases](https://github.com/javiersotogarciadevillegas/globus1500-descargas/releases).
+Versión 2.0 · Los archivos están en la carpeta [`descargas/`](descargas). Los enlaces de arriba descargan siempre la versión más nueva.
 
 ## 💻 Windows (10 y 11)
 

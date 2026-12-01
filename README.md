@@ -34,7 +34,7 @@ Hace falta **Microsoft Edge WebView2**, que ya viene con Windows 10 y 11.
 
 - Cada programa se puede abrir **5 veces de prueba**.
 - La 6.ª vez enseña un **código de equipo** (empieza por **G** en la Guía y por **T** en Mi tratamiento).
-- Envía ese código al autor y te devolverá tu **clave de activación**. Una vez puesta, ese programa queda activado en ese equipo.
+- **Pide la clave en los comentarios del vídeo de YouTube**: escribe tu código de equipo (por ejemplo `G-K7M2-9QXR`) y el autor te responderá con tu **clave de activación**. Una vez puesta, ese programa queda activado en ese equipo.
 - La Guía y Mi tratamiento son programas distintos: cada uno tiene su propia clave.
 
 ---
